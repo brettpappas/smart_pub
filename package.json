@@ -231,6 +231,11 @@
           "enum": ["visual", "text"],
           "default": "visual",
           "description": "Default search mode when adding dependencies"
+        },
+        "smartPub.showUpdateDiagnostics": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show inline diagnostics when a package has an update available"
         }
       }
     }

@@ -215,9 +215,11 @@ export class PubspecAnalyzer {
 
   private updateDiagnostics(document: vscode.TextDocument, analyses: PackageAnalysis[]): void {
     const diagnostics: vscode.Diagnostic[] = [];
+    const config = vscode.workspace.getConfiguration('smartPub');
+    const showUpdateDiagnostics = config.get<boolean>('showUpdateDiagnostics', true);
 
     for (const analysis of analyses) {
-      if (analysis.isOutdated) {
+      if (analysis.isOutdated && showUpdateDiagnostics) {
         const diagnostic = new vscode.Diagnostic(
           analysis.range,
           `Package '${analysis.name}' has an update available: ${analysis.currentVersion} → ${analysis.latestVersion}`,

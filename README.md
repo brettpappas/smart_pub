@@ -17,18 +17,23 @@ Transform your Flutter development workflow with **Smart Pub Manager** - the mos
 ## Key Features
 
 ### Visual Package Search
+
 Advanced search interface with rich package information, popularity metrics, and one-click installation.
 
 ### Dependency Health Monitoring
+
 Real-time health scores, outdated package detection, and visual status indicators.
 
 ### Smart Categorization
+
 Automatic package categorization with visual icons for UI, State Management, Networking, and more.
 
 ### Intelligent Filtering
+
 Powerful filtering system with search, category filters, and sorting options.
 
 ### Conflict Resolution
+
 Automatic detection and resolution of dependency version conflicts.
 
 ---
@@ -38,28 +43,32 @@ Automatic detection and resolution of dependency version conflicts.
 <div align="center">
 
 ### Visual Package Browser
-*Modern search interface with rich package information*
+
+_Modern search interface with rich package information_
 
 <img src="screenshots/Pub Dev In VS CODE.png" alt="Visual Package Search" width="800"/>
 
 ---
 
 ### Smart Dependency Tree
-*Intelligent sidebar with categorization and health monitoring*
+
+_Intelligent sidebar with categorization and health monitoring_
 
 <img src="screenshots/Tree Package + Info.png" alt="Dependency Tree" width="800"/>
 
 ---
 
 ### Rich Package Information
-*Detailed tooltips with version info, categories, and quick actions*
+
+_Detailed tooltips with version info, categories, and quick actions_
 
 <img src="screenshots/Info Tooltip.png" alt="Package Information" width="800"/>
 
 ---
 
 ### One-Click Package Addition
-*Streamlined workflow for adding dependencies to your project*
+
+_Streamlined workflow for adding dependencies to your project_
 
 <img src="screenshots/Add Package.png" alt="Add Package" width="800"/>
 
@@ -78,6 +87,7 @@ Automatic detection and resolution of dependency version conflicts.
    - Click Install
 
 2. **From Command Line:**
+
    ```bash
    code --install-extension villegas-john.smart-pub-manager
    ```
@@ -104,6 +114,7 @@ Access the modern search interface in multiple ways:
 ```
 
 **Features:**
+
 - **Category Filtering**: UI Components, State Management, Networking, etc.
 - **Visual Metrics**: Popularity bars, likes, pub points, health scores
 - **Smart Tags**: Flutter, Dart, category badges
@@ -115,11 +126,13 @@ Access the modern search interface in multiple ways:
 The Smart Pub sidebar provides comprehensive project overview:
 
 #### Project Health Dashboard
+
 - **Health Score**: Visual percentage of up-to-date dependencies
 - **Update Alerts**: Clear indicators for outdated packages
 - **Statistics**: Total packages, outdated count, dependency types
 
 #### Advanced Filtering System
+
 ```
 Search & Filters (expandable section)
 ├── Search Input - Filter by package name or description
@@ -133,7 +146,9 @@ Search & Filters (expandable section)
 ```
 
 #### Smart Categorization
+
 Every package is automatically categorized with appropriate icons:
+
 - **UI Components**: Flutter widgets, animations, UI libraries
 - **State Management**: Provider, Bloc, Riverpod, GetX
 - **Networking**: HTTP, Dio, GraphQL, REST APIs
@@ -154,43 +169,48 @@ Customize Smart Pub Manager in VS Code settings:
   "smartPub.enableCache": true,
   "smartPub.cacheExpiration": 3600,
   "smartPub.maxSearchResults": 20,
-  "smartPub.defaultSearchMode": "visual"
+  "smartPub.defaultSearchMode": "visual",
+  "smartPub.showUpdateDiagnostics": true
 }
 ```
 
-| Setting | Description | Default |
-|---------|-------------|---------|
-| `autoRunPubGet` | Automatically run `flutter pub get` after changes | `true` |
-| `enableCache` | Cache search results for better performance | `true` |
-| `cacheExpiration` | Cache duration in seconds | `3600` (1 hour) |
-| `maxSearchResults` | Maximum search results to display | `20` |
-| `defaultSearchMode` | Default search interface (visual/text) | `visual` |
+| Setting                 | Description                                                    | Default         |
+| ----------------------- | -------------------------------------------------------------- | --------------- |
+| `autoRunPubGet`         | Automatically run `flutter pub get` after changes              | `true`          |
+| `enableCache`           | Cache search results for better performance                    | `true`          |
+| `cacheExpiration`       | Cache duration in seconds                                      | `3600` (1 hour) |
+| `maxSearchResults`      | Maximum search results to display                              | `20`            |
+| `defaultSearchMode`     | Default search interface (visual/text)                         | `visual`        |
+| `showUpdateDiagnostics` | Show inline diagnostics when a package has an update available | `true`          |
 
 ---
 
 ## Command Reference
 
 ### Main Commands
-| Command | Shortcut | Description |
-|---------|----------|-------------|
-| `Smart Pub: Search Flutter Packages (Visual)` | `Ctrl+Shift+P` | Open visual search interface |
-| `Smart Pub: Search Dependencies in Sidebar` | `Ctrl+F` (in sidebar) | Search within dependency tree |
-| `Smart Pub: Add Dependency` | - | Add package to pubspec.yaml |
-| `Smart Pub: Update All Dependencies` | - | Check and update all packages |
-| `Smart Pub: Resolve Dependency Conflicts` | - | Auto-resolve version conflicts |
+
+| Command                                       | Shortcut              | Description                    |
+| --------------------------------------------- | --------------------- | ------------------------------ |
+| `Smart Pub: Search Flutter Packages (Visual)` | `Ctrl+Shift+P`        | Open visual search interface   |
+| `Smart Pub: Search Dependencies in Sidebar`   | `Ctrl+F` (in sidebar) | Search within dependency tree  |
+| `Smart Pub: Add Dependency`                   | -                     | Add package to pubspec.yaml    |
+| `Smart Pub: Update All Dependencies`          | -                     | Check and update all packages  |
+| `Smart Pub: Resolve Dependency Conflicts`     | -                     | Auto-resolve version conflicts |
 
 ### Filter & Sort Commands
-| Command | Description |
-|---------|-------------|
+
+| Command                                | Description                                   |
+| -------------------------------------- | --------------------------------------------- |
 | `Smart Pub: Change Dependency Sorting` | Switch between name, status, category sorting |
-| `Smart Pub: Clear All Filters` | Reset all filters and search |
-| `Smart Pub: Refresh Dependencies` | Reload dependency information |
+| `Smart Pub: Clear All Filters`         | Reset all filters and search                  |
+| `Smart Pub: Refresh Dependencies`      | Reload dependency information                 |
 
 ### Utility Commands
-| Command | Description |
-|---------|-------------|
-| `Smart Pub: Analyze Current pubspec.yaml` | Deep analysis of current file |
-| `Smart Pub: Clear Cache` | Clear all cached search results |
+
+| Command                                   | Description                     |
+| ----------------------------------------- | ------------------------------- |
+| `Smart Pub: Analyze Current pubspec.yaml` | Deep analysis of current file   |
+| `Smart Pub: Clear Cache`                  | Clear all cached search results |
 
 ---
 
@@ -229,6 +249,7 @@ src/
 ### Extension Activation
 
 The extension automatically activates when:
+
 - A `pubspec.yaml` file is detected in the workspace
 - Flutter project structure is identified
 - User executes any Smart Pub command
@@ -249,17 +270,20 @@ We welcome contributions! Here's how to get started:
 ### Development Setup
 
 1. **Clone the repository:**
+
    ```bash
    git clone https://github.com/dvillegastech/smart_pub.git
    cd smart_pub
    ```
 
 2. **Install dependencies:**
+
    ```bash
    npm install
    ```
 
 3. **Build the extension:**
+
    ```bash
    npm run compile
    ```
@@ -314,29 +338,35 @@ Vote for features on our [GitHub Discussions](https://github.com/dvillegastech/s
 <summary><strong>Search not working</strong></summary>
 
 **Solution:**
+
 1. Check internet connection
 2. Clear cache: `Smart Pub: Clear Cache`
 3. Restart VS Code
 4. Verify pub.dev is accessible
+
 </details>
 
 <details>
 <summary><strong>Dependencies not updating</strong></summary>
 
 **Solution:**
+
 1. Ensure `pubspec.yaml` is valid YAML
 2. Check Flutter SDK is properly installed
 3. Run `flutter pub get` manually
 4. Verify write permissions in project directory
+
 </details>
 
 <details>
 <summary><strong>Sidebar not showing</strong></summary>
 
 **Solution:**
+
 1. Open Flutter project with `pubspec.yaml`
 2. Click the package icon in Activity Bar
 3. Reload window: `Ctrl+Shift+P` → "Developer: Reload Window"
+
 </details>
 
 ### Getting Help
@@ -344,7 +374,7 @@ Vote for features on our [GitHub Discussions](https://github.com/dvillegastech/s
 - **Documentation**: Check this README for detailed instructions
 - **Bug Reports**: [GitHub Issues](https://github.com/dvillegastech/smart_pub/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/dvillegastech/smart_pub/discussions)
-- **Contact**: dvillegastech@gmail.com
+- **Contact**: <dvillegastech@gmail.com>
 
 ---
 
@@ -369,4 +399,4 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 [⭐ Star on GitHub](https://github.com/dvillegastech/smart_pub) • [📦 VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=villegas-john.smart-pub-manager) • [🐛 Report Issues](https://github.com/dvillegastech/smart_pub/issues)
 
-</div> 
+</div>
